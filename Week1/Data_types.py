@@ -7,11 +7,3 @@ print(type(a))
 print(type(b))
 print(type(c))
 print(type(d))
-
-
-
-'''Output
-<class 'int'>
-<class 'str'>
-<class 'float'>
-<class 'str'>'''
