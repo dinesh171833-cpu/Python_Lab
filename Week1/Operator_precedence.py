@@ -7,12 +7,3 @@ print("a =", a)
 print("b =", b)
 print("c =", c)
 print("d =", d)
-
-
-
-
-'''Output
-a = 11
-b = 18
-c = 512
-d = 64'''
