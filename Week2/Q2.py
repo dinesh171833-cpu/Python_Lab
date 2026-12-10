@@ -1,5 +1,5 @@
 p=float(input("enter principal amount"))
-t=float(input("enter time period in months"))
+t=float(input("enter time period in years"))
 r=float(input("enter interest rate"))
 ci=p*(1+r/100)**t-p
 print("compound interesrt is",ci)
